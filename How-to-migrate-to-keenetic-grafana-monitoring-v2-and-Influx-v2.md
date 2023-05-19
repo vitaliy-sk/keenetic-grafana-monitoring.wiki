@@ -30,6 +30,7 @@ Sample:
 
 `Authorization		Token <TOKEN_VALUE>`
 
+**"Token"** word should be before token value itself 
 Your dashboard should work and be compatible with existing queries
 
 # Update your config.ini
